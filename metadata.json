@@ -1,0 +1,6 @@
+{
+  "name": "HandQuest",
+  "description": "Glove-free AR hand motor rehabilitation prototype combining MediaPipe 21-landmark camera tracking, wrist IMU, and FSR pressure ball telemetry with interactive garden therapy games.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
