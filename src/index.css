@@ -1,0 +1,231 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fredoka", system-ui, -apple-system, sans-serif;
+  --font-storybook: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-sans: "Nunito", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+@layer base {
+  html, body {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    overflow-x: clip;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Casual 2D Sunlit Garden Game World Surfaces & Tactile 3D Chrome */
+.game-world-bg {
+  background-color: #9ee36a;
+  background-image:
+    radial-gradient(circle at 14% 8%, rgba(255, 255, 255, 0.72) 0%, rgba(255, 255, 255, 0) 24%),
+    radial-gradient(circle at 86% 6%, rgba(255, 255, 255, 0.65) 0%, rgba(255, 255, 255, 0) 22%),
+    linear-gradient(180deg, #6eceff 0%, #b5ebff 28%, #dff7be 68%, #99df64 100%);
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+}
+
+.game-wood-bar {
+  background: linear-gradient(180deg, #b86f34 0%, #8f4e1f 52%, #723b14 100%);
+  border-bottom: 4px solid #442109;
+  box-shadow:
+    inset 0 2px 0 rgba(255, 232, 184, 0.45),
+    0 5px 14px rgba(56, 28, 8, 0.25);
+}
+
+.game-panel {
+  background: linear-gradient(180deg, #fffef6 0%, #fff6dc 100%);
+  border: 3px solid #8b5626;
+  box-shadow:
+    inset 0 2px 0 rgba(255, 255, 255, 0.9),
+    0 6px 0 #6c3f18,
+    0 12px 22px rgba(55, 30, 10, 0.18);
+}
+
+.game-card-tile {
+  background: linear-gradient(180deg, #fffef7 0%, #fff5d6 100%);
+  border: 3px solid #8b5626;
+  box-shadow:
+    inset 0 2px 0 rgba(255, 255, 255, 0.9),
+    0 6px 0 #6e4119,
+    0 10px 20px rgba(45, 25, 8, 0.18);
+  transition: transform 140ms ease, box-shadow 140ms ease, border-color 140ms ease;
+}
+
+.game-card-tile:hover {
+  transform: translateY(-3px);
+  border-color: #2f9e2f;
+  box-shadow:
+    inset 0 2px 0 rgba(255, 255, 255, 0.95),
+    0 9px 0 #1f6f24,
+    0 16px 26px rgba(32, 74, 24, 0.24);
+}
+
+.game-card-tile:active {
+  transform: translateY(2px);
+  box-shadow:
+    inset 0 2px 0 rgba(255, 255, 255, 0.8),
+    0 3px 0 #1f6f24,
+    0 6px 12px rgba(32, 74, 24, 0.2);
+}
+
+.game-btn-green {
+  background: linear-gradient(180deg, #74e84c 0%, #3ac434 52%, #249b24 100%);
+  border: 2.5px solid #165e19;
+  color: #ffffff;
+  text-shadow: 0 2px 0 rgba(16, 75, 20, 0.72);
+  box-shadow:
+    inset 0 3px 0 rgba(255, 255, 255, 0.48),
+    0 5px 0 #165e19,
+    0 8px 16px rgba(17, 74, 21, 0.28);
+  transition: transform 110ms ease, box-shadow 110ms ease, filter 110ms ease;
+}
+
+.game-btn-green:hover:not(:disabled) {
+  filter: brightness(1.05);
+  transform: translateY(-1px);
+  box-shadow:
+    inset 0 3px 0 rgba(255, 255, 255, 0.56),
+    0 6px 0 #165e19,
+    0 10px 18px rgba(17, 74, 21, 0.32);
+}
+
+.game-btn-green:active:not(:disabled) {
+  transform: translateY(3px);
+  box-shadow:
+    inset 0 2px 0 rgba(255, 255, 255, 0.36),
+    0 2px 0 #165e19;
+}
+
+.game-btn-gold {
+  background: linear-gradient(180deg, #ffeb6b 0%, #ffc426 55%, #ea930c 100%);
+  border: 2.5px solid #7d3e08;
+  color: #462004;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.55);
+  box-shadow:
+    inset 0 3px 0 rgba(255, 255, 255, 0.58),
+    0 4px 0 #7d3e08,
+    0 7px 14px rgba(114, 56, 7, 0.24);
+  transition: transform 110ms ease, box-shadow 110ms ease, filter 110ms ease;
+}
+
+.game-btn-gold:hover:not(:disabled) {
+  filter: brightness(1.04);
+  transform: translateY(-1px);
+}
+
+.game-btn-gold:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow:
+    inset 0 2px 0 rgba(255, 255, 255, 0.4),
+    0 2px 0 #7d3e08;
+}
+
+.game-btn-wood {
+  background: linear-gradient(180deg, #fffdf4 0%, #f9e6be 100%);
+  border: 2.5px solid #7d4c21;
+  color: #42220b;
+  box-shadow:
+    inset 0 2px 0 rgba(255, 255, 255, 0.85),
+    0 4px 0 #6b3d17,
+    0 6px 12px rgba(62, 34, 10, 0.16);
+  transition: transform 110ms ease, box-shadow 110ms ease, filter 110ms ease;
+}
+
+.game-btn-wood:hover:not(:disabled) {
+  filter: brightness(1.03);
+  transform: translateY(-1px);
+}
+
+.game-btn-wood:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow:
+    inset 0 2px 0 rgba(255, 255, 255, 0.65),
+    0 2px 0 #6b3d17;
+}
+
+.game-btn-coral {
+  background: linear-gradient(180deg, #ff8d72 0%, #ef573d 55%, #c93720 100%);
+  border: 2.5px solid #791b0e;
+  color: #ffffff;
+  text-shadow: 0 2px 0 rgba(102, 20, 10, 0.72);
+  box-shadow:
+    inset 0 3px 0 rgba(255, 255, 255, 0.42),
+    0 4px 0 #791b0e,
+    0 7px 14px rgba(114, 26, 14, 0.24);
+  transition: transform 110ms ease, box-shadow 110ms ease, filter 110ms ease;
+}
+
+.game-btn-coral:hover:not(:disabled) {
+  filter: brightness(1.05);
+  transform: translateY(-1px);
+}
+
+.game-btn-coral:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow:
+    inset 0 2px 0 rgba(255, 255, 255, 0.35),
+    0 2px 0 #791b0e;
+}
+
+.game-title-stroke {
+  color: #ffe347;
+  text-shadow:
+    -2px -2px 0 #5a2b0c,
+     2px -2px 0 #5a2b0c,
+    -2px  2px 0 #5a2b0c,
+     2px  2px 0 #5a2b0c,
+     0px  5px 0 #3f1d07,
+     0px  9px 18px rgba(34, 15, 4, 0.45);
+}
+
+.game-header-title {
+  color: #fff9e6;
+  text-shadow:
+    0 2px 0 #4a230a,
+    0 3px 8px rgba(40, 18, 5, 0.35);
+}
+
+.game-stage-frame {
+  border: 4px solid #75441c;
+  box-shadow:
+    inset 0 0 0 2px rgba(255, 232, 179, 0.45),
+    0 8px 0 #4d2a0f,
+    0 16px 28px rgba(38, 22, 8, 0.28);
+}
+
+.mobile-play-hud-bar {
+  background: linear-gradient(180deg, rgba(42, 23, 10, 0.84) 0%, rgba(28, 15, 6, 0.72) 100%);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1.5px solid rgba(216, 165, 96, 0.55);
+  box-shadow: 0 6px 18px rgba(16, 8, 2, 0.34);
+}
+
+.mobile-play-cue-pill {
+  background: rgba(255, 253, 242, 0.94);
+  border: 2px solid #8b5626;
+  box-shadow: 0 3px 0 #5c3514, 0 8px 18px rgba(26, 14, 4, 0.32);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
